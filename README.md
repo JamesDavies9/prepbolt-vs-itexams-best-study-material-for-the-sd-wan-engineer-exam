@@ -2,11 +2,11 @@
 
 <p>The Palo Alto Networks SD-WAN Engineer certification is designed for networking professionals who want to demonstrate their ability to design, deploy, configure, monitor, and troubleshoot modern SD-WAN environments. It focuses on Prisma SD-WAN and its role in building reliable, secure, and efficient enterprise networks.</p>
 
-<p>Preparing for this certification requires more than understanding basic networking concepts. Candidates need practical knowledge of network architecture, routing, bandwidth planning, security policies, application performance, and advanced troubleshooting. They must also understand how Prisma SD-WAN works with other Palo Alto Networks technologies to support Secure Access Service Edge (SASE).</p>
+<p>Preparing for this certification requires more than a basic understanding of networking concepts. Candidates need practical knowledge of network architecture, routing, bandwidth planning, security policies, application performance, and advanced troubleshooting. They must also understand how Prisma SD-WAN works with other Palo Alto Networks technologies to support Secure Access Service Edge (SASE).</p>
 
 <p>Finding suitable preparation material can be challenging. Some candidates prefer free online questions, while others want structured practice tests and downloadable study resources. Two platforms worth examining are <strong>PrepBolt</strong> and <strong>ITExams</strong>.</p>
 
-<p>This comparison explores what both platforms offer, how their preparation approaches differ, and which option may be more suitable for candidates preparing for the Palo Alto Networks SD-WAN Engineer exam.</p>
+<p>This comparison explores what each platform offers, how their preparation approaches differ, and which option may suit candidates preparing for the Palo Alto Networks SD-WAN Engineer exam.</p>
 
 <h2>Understanding the Palo Alto Networks SD-WAN Engineer Certification</h2>
 
@@ -127,7 +127,7 @@
 
 <p>You should also become familiar with analyzing network data, using available analytics, and identifying opportunities to optimize network configurations.</p>
 
-<p>These five domains and their weightings follow the official Palo Alto Networks SD-WAN Engineer datasheet. &lt;Cite refs={[&quot;turn778638view0&quot;]}/&gt;</p>
+<p>These five domains and their weightings follow the official Palo Alto Networks SD-WAN Engineer datasheet.</p>
 
 <h2>PrepBolt vs. ITExams: Side-by-Side Comparison</h2>
 
